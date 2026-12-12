@@ -1,38 +1,8 @@
-# Лабораторная работа №6
+{\rtf1\ansi\ansicpg1251\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
 
-Работа с docker и docker compose
-
-## Структура директории `java`
-
-Описание директории: `java/README.md`
-Назначение: Отработка создания Dockerfile (см. файл лаб. раб. №6)
-
-## Структура директории `nginx`
-
-`dist/` - билд фронта, для nginx
-
-`nginx.conf` - конфигурационный файл nginx
-
-`Dockerfile` - файл образа nginx
-
-## Структура директории backend
-
-`src/` - исходный код приложения
-
-`pyproject.toml` - файл с зависимостями
-
-`.env.example` - пример файла `.env` с переменными окружения, которые должны быть определены для работы приложения
-
-`tests` - тесты
-
-### Переменные окружения
-
-| Переменная    | Описание                                              | Значение по умолчанию |
-|---------------|-------------------------------------------------------|-----------------------|
-| `SERVER_ADDR` | Адрес хоста                                           | 0.0.0.0
-| `SERVER_PORT` | Порт, который будет прослушивать приложение           | 8080
-| `DB_ADDR`     | Адрес БД                                              | <нет>
-| `DB_USER`     | Пользователь БД (должен совпадать с `POSTGRES_USER`)  | <нет>
-| `DB_PASSWORD` | Пароль от БД (должен совпадать с `POSTGRES_PASSWORD`) | <нет>
-| `DB_PORT`     | Порт, который прослушивает БД                         | 5432
-| `DB_NAME`     | Имя БД (должен совпадать с `POSTGRES_DB`)             | <нет>
+\f0\fs24 \cf0 Hello peoples!}

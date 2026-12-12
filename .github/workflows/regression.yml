@@ -17,5 +17,5 @@ jobs:
       - run: |
           pip install pdm
           pdm install
-          pdm add -dG test pytest httpx
+          pdm add -dG test pytest httpx "psycopg[binary]"
       - run: PYTHONPATH=src pdm run pytest tests/test_user.py
